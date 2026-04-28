@@ -1,2 +1,2 @@
 # SQL-Fundamentals---Select-Filtering
-SQL Exircise 1
+SQL Exircise 2
